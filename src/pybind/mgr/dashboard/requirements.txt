@@ -11,7 +11,6 @@ pyyaml
 natsort
 setuptools
 jsonpatch
-grpcio==1.78.0
-grpcio-tools==1.78.0
-lxml==4.8.0  # to fix https://github.com/xmlsec/python-xmlsec/issues/320
+grpcio
+grpcio-tools
 xmltodict
